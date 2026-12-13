@@ -8,3 +8,5 @@ wheels/
 
 # Virtual environments
 .venv
+INTERVIEW_QUESTIONS_AND_ANSWERS.md
+logs/
